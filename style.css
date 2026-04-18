@@ -1,0 +1,92 @@
+:root {
+    --atomic-orange: #ff4d00;
+    --dark-bg: #0d0d0d;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+    background-color: #000;
+    color: #eee;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* Requirement: 1320px Wrapper */
+.wrapper {
+    max-width: 1320px;
+    margin: 0 auto;
+    background: var(--dark-bg);
+    box-shadow: 0 0 100px rgba(255, 77, 0, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 50px;
+    background: rgba(0,0,0,0.9);
+    border-bottom: 2px solid var(--atomic-orange);
+    position: sticky; top: 0; z-index: 1000;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover { color: var(--atomic-orange); }
+
+/* Table Styling for Inventory */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 40px 0;
+    background: var(--glass);
+}
+
+th, td { padding: 20px; border: 1px solid #222; text-align: left; }
+th { background: var(--atomic-orange); color: #000; }
+
+footer {
+    padding: 50px;
+    text-align: center;
+    border-top: 1px solid #222;
+    font-size: 0.8rem;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.6;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+/* This is what highlights the current page */
+.nav-links a.active {
+    opacity: 1;
+    color: var(--atomic-orange);
+    border-bottom: 2px solid var(--atomic-orange);
+    padding-bottom: 5px;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+}
+
+/* The unique Tech Specs button style */
+.btn-spec-nav {
+    border: 2px solid var(--atomic-orange);
+    color: var(--atomic-orange) !important;
+    padding: 10px 20px;
+    opacity: 1 !important;
+}

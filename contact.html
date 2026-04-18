@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW /// M | Join the Fleet</title>
+    <style>
+        :root {
+            --m-blue: #0066B3;
+            --m-red: #E30613;
+            --bg-dark: #0a0a0a;
+            --card-bg: #111111;
+            --text-main: #ffffff;
+            --text-dim: #888888;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* PRODUCTION VIEWPORT */
+        .site-container {
+            width: 100%;
+            max-width: 1200px;
+            background: var(--bg-dark);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* NAVIGATION */
+        nav {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        .logo span { color: var(--m-blue); font-style: italic; }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-dim);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover { color: white; }
+
+        .cta-btn {
+            padding: 10px 24px;
+            border: 1px solid var(--m-blue);
+            color: white;
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover { background: var(--m-blue); }
+
+        /* CONTACT FORM SECTION */
+        main {
+            padding: 100px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-grow: 1;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: var(--m-red);
+            font-weight: 700;
+            letter-spacing: 6px;
+            font-size: 0.8rem;
+            margin-bottom: 60px;
+            text-transform: uppercase;
+        }
+
+        .contact-card {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 550px;
+            padding: 60px;
+            border: 1px solid rgba(255,255,255,0.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .input-group {
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.65rem;
+            font-weight: 700;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 12px 0;
+            color: white;
+            font-size: 1rem;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-bottom-color: var(--m-blue);
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 20px;
+            background: var(--m-blue);
+            color: white;
+            border: none;
+            font-weight: 900;
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.4s;
+            margin-top: 20px;
+        }
+
+        .submit-button:hover {
+            background: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 60px;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .footer-logo {
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: #333;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="site-container">
+        <nav>
+            <div class="logo">CROSSFIRE <span>/// CR</span></div>
+            <div class="nav-links">
+              <a href="index.html" class="btn-spec-nav">HOME</a>
+            <a href="models.html" class="btn-spec-nav">INVENTORY</a>
+            <a href="gallery.html" class="btn-spec-nav">GALLERY</a>
+            <a href="services.html" class="btn-spec-nav">SERVICES</a>
+            <a href="contact.html" class="btn-spec-nav">CONTACT</a>  
+            </div>
+        </nav>
+
+        <main>
+            <h1>JOIN THE FLEET</h1>
+            <p class="subtitle">Enlist for the ultimate drive</p>
+
+            <div class="contact-card">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Driver Name">
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="communications@m-power.com">
+                </div>
+                <button class="submit-button">TRANSMIT</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-logo">BMW M Performance | Est. 1972</div>
+        </footer>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CROSSFIRE | Engineered For Grit</title>
+    <style>
+        :root {
+            --atomic-orange: #FF5722;
+            --dirt-black: #080808;
+            --text-light: #ffffff;
+            --nav-bg: rgba(0, 0, 0, 0.95);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial Black', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--dirt-black);
+            color: var(--text-light);
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 20px 60px; 
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            z-index: 1000; 
+            background: var(--nav-bg);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-size: 1.6rem; 
+            color: #fff; 
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: var(--atomic-orange);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.75rem;
+            letter-spacing: 2.5px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            opacity: 0.6;
+        }
+
+        /* HIGHLIGHTED HOME MENU */
+        .nav-links a.active {
+            opacity: 1;
+            color: var(--atomic-orange);
+            border-bottom: 2px solid var(--atomic-orange);
+            padding-bottom: 5px;
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        /* UNIQUE TECH SPECS BUTTON */
+        .btn-spec-nav {
+            padding: 12px 30px !important;
+            border: 2px solid var(--atomic-orange) !important;
+            color: var(--atomic-orange) !important;
+            opacity: 1 !important;
+            transition: all 0.4s ease !important;
+            margin-left: 10px;
+        }
+
+        .btn-spec-nav:hover {
+            background: var(--atomic-orange);
+            color: #000 !important;
+            box-shadow: 0 0 15px rgba(255, 87, 34, 0.4);
+        }
+
+        /* --- HERO SECTION --- */
+        header {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=2070&auto=format&fit=crop'); 
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-text p.subtitle {
+            color: var(--atomic-orange); 
+            letter-spacing: 10px; 
+            font-size: 0.9rem; 
+            margin-bottom: 15px;
+        }
+
+        .hero-text h1 {
+            font-size: clamp(3.5rem, 9vw, 7rem);
+            line-height: 0.85;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .explore-link {
+            display: inline-block;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            border-bottom: 3px solid var(--atomic-orange);
+            padding-bottom: 8px;
+            transition: 0.3s;
+        }
+
+        /* --- SPECS SECTION --- */
+        #specs {
+            padding: 120px 10%;
+            background: #000;
+            text-align: center;
+        }
+
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .stat-card {
+            padding: 40px;
+            border: 1px solid #1a1a1a;
+            transition: 0.3s;
+        }
+
+        .stat-card:hover {
+            border-color: var(--atomic-orange);
+        }
+
+        .stat-card h3 {
+            font-size: 3rem;
+            color: var(--atomic-orange);
+        }
+
+        /* THE REAL WORLD DATA BUTTON */
+        .btn-real-world {
+            display: inline-block;
+            margin-top: 60px;
+            padding: 20px 40px;
+            background: var(--atomic-orange);
+            color: #000;
+            text-decoration: none;
+            font-weight: 900;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .btn-real-world:hover {
+            background: #fff;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            color: #333;
+            letter-spacing: 5px;
+            font-size: 0.7rem;
+            border-top: 1px solid #111;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">CROSS<span>FIRE</span></div>
+        <div class="nav-links">
+           <a href="index.html" class="btn-spec-nav">HOME</a>
+            <a href="models.html" class="btn-spec-nav">INVENTORY</a>
+            <a href="gallery.html" class="btn-spec-nav">GALLERY</a>
+            <a href="services.html" class="btn-spec-nav">SERVICES</a>
+            <a href="contact.html" class="btn-spec-nav">CONTACT</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero-text">
+            <p class="subtitle">NEPAL'S #1 ENDURO</p>
+            <h1>RAW<br>POWER.</h1>
+            <p style="font-family: sans-serif; max-width: 500px; color: #ccc; margin-bottom: 40px; font-weight: 300; line-height: 1.6;">
+                The Crossfire GR7 250 is engineered to dominate the toughest trails in the Himalayas. Experience true mechanical grit.
+            </p>
+            <a href="models.html" class="explore-link">EXPLORE THE LINEUP →</a>
+        </div>
+    </header>
+
+    <section id="specs">
+        <h2 style="font-size: 3rem;">GR7 PERFORMANCE</h2>
+        <div class="stats-container">
+            <div class="stat-card">
+                <h3>250</h3>
+                <p style="color: #666; letter-spacing: 2px;">CC ENGINE</p>
+            </div>
+            <div class="stat-card">
+                <h3>30.5</h3>
+                <p style="color: #666; letter-spacing: 2px;">HORSEPOWER</p>
+            </div>
+            <div class="stat-card">
+                <h3>108</h3>
+                <p style="color: #666; letter-spacing: 2px;">KG WEIGHT</p>
+            </div>
+        </div>
+
+        <a href="https://crossfirenepal.com/models/gr7/" target="_blank" class="btn-real-world">
+            VIEW OFFICIAL WEBSITE DATA ↗
+        </a>
+    </section>
+
+    <footer>
+        © 2026 CROSSFIRE NEPAL | KATHMANDU
+    </footer>
+
+</body>
+</html>
